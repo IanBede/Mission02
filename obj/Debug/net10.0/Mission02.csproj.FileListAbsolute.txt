@@ -1,0 +1,14 @@
+/Users/ianbede/Desktop/Mission02/bin/Debug/net10.0/Mission02
+/Users/ianbede/Desktop/Mission02/bin/Debug/net10.0/Mission02.deps.json
+/Users/ianbede/Desktop/Mission02/bin/Debug/net10.0/Mission02.runtimeconfig.json
+/Users/ianbede/Desktop/Mission02/bin/Debug/net10.0/Mission02.dll
+/Users/ianbede/Desktop/Mission02/bin/Debug/net10.0/Mission02.pdb
+/Users/ianbede/Desktop/Mission02/obj/Debug/net10.0/Mission02.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ianbede/Desktop/Mission02/obj/Debug/net10.0/Mission02.AssemblyInfoInputs.cache
+/Users/ianbede/Desktop/Mission02/obj/Debug/net10.0/Mission02.AssemblyInfo.cs
+/Users/ianbede/Desktop/Mission02/obj/Debug/net10.0/Mission02.csproj.CoreCompileInputs.cache
+/Users/ianbede/Desktop/Mission02/obj/Debug/net10.0/Mission02.dll
+/Users/ianbede/Desktop/Mission02/obj/Debug/net10.0/refint/Mission02.dll
+/Users/ianbede/Desktop/Mission02/obj/Debug/net10.0/Mission02.pdb
+/Users/ianbede/Desktop/Mission02/obj/Debug/net10.0/Mission02.genruntimeconfig.cache
+/Users/ianbede/Desktop/Mission02/obj/Debug/net10.0/ref/Mission02.dll
